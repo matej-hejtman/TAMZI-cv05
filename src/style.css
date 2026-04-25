@@ -1,0 +1,29 @@
+:root {
+    --p: #ecc412;
+    --bg1: #414141;
+    --bg2: #1f1f1f;
+    --ion-color-primary: var(--p);
+}
+
+svg {
+    width: 100px;
+    height: auto;
+    color: var(--p);
+}
+
+.img {
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+ion-toolbar {
+    --background: var(--bg1);
+    --color: var(--p);
+}
+
+ion-content {
+    --background: var(--bg2);
+}
